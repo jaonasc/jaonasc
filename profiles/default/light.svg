@@ -1,5 +1,5 @@
 
-<svg width="800" height="986" viewBox="0 0 800 986" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="1122" viewBox="0 0 800 1122" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="" width="800" height="986" fill="#ffffff" rx="8" />
+  <rect class="" width="800" height="1122" fill="#ffffff" rx="8" />
 
   
   
@@ -111,7 +111,40 @@
     </g>
   
 
-    <g transform="translate(0, 720)" id="widget-widget_25c66f40-3388-4dac-acab-f8c67f387f29">
+    <g transform="translate(0, 720)" id="widget-widget_1794315684608_4">
+
+      
+      
+      <rect class="" x="0" y="0" width="800" height="120" fill="#080808" stroke="#222222" stroke-width="1" rx="8" />
+      
+      
+    <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ SOCIAL MEDIA ]</text>
+    
+        <a href="https://github.com/jaonasc" target="_blank" rel="noopener noreferrer" cursor="pointer">
+          <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" x="24" y="44" width="100" height="28" preserveAspectRatio="xMinYMid meet" />
+        </a>
+      
+
+        <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-do-nascimento-costa-82431b326/" target="_blank" rel="noopener noreferrer" cursor="pointer">
+          <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" x="134" y="44" width="115" height="28" preserveAspectRatio="xMinYMid meet" />
+        </a>
+      
+
+        <a href="mailto:joaovnascimentocost@gmail.com" target="_blank" rel="noopener noreferrer" cursor="pointer">
+          <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" x="259" y="44" width="92" height="28" preserveAspectRatio="xMinYMid meet" />
+        </a>
+      
+
+        <a href="https://www.instagram.com/jaov.n/" target="_blank" rel="noopener noreferrer" cursor="pointer">
+          <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" x="361" y="44" width="122" height="28" preserveAspectRatio="xMinYMid meet" />
+        </a>
+      
+  
+  
+    </g>
+  
+
+    <g transform="translate(0, 856)" id="widget-widget_25c66f40-3388-4dac-acab-f8c67f387f29">
 
       
       
